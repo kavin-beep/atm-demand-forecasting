@@ -12,7 +12,8 @@ Data Mining project for **FinTrust Bank Ltd.** (a case-study scenario, not a rea
 | `figures/` | Charts used in the FA-1 storyboard |
 
 ## How to run
-**Google Colab:** open the notebook from GitHub in Colab (`File → Open notebook → GitHub`), upload `data/atm_cash_management_dataset.csv` (or set `DATA_PATH`), then `Runtime → Run all`. The planner dropdowns are live in Colab.
+**Google Colab (no setup needed):** [Open FA-2 in Colab](https://colab.research.google.com/github/kavin-beep/atm-demand-forecasting/blob/main/FA2_ATM_Insights_Planner.ipynb), then `Runtime → Run all`. The notebook downloads the dataset from this repo automatically (with a CDN mirror as backup), and the planner dropdowns are live in Colab.
+FA-1: [Open in Colab](https://colab.research.google.com/github/kavin-beep/atm-demand-forecasting/blob/main/FA1_ATM_Preprocessing.ipynb)
 
 **Locally:**
 ```bash
